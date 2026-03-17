@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "278840017502",
+    "project_id": "miniproject-bd393",
+    "storage_bucket": "miniproject-bd393.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278840017502:android:bc0f3afa23572a5649eacf",
+        "android_client_info": {
+          "package_name": "com.example.coffeeshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz-JDVPm5V6-dmFqY2MkIiUGM6AygIy5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
